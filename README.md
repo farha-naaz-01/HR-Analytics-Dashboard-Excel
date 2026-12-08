@@ -1,4 +1,3 @@
-
 # HR Analytics Dashboard - Deepak Eduworld Ltd
 
 Interactive HR Dashboard built in MS Excel to analyze 500 employees data.
