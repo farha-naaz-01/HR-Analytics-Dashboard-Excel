@@ -1,4 +1,4 @@
-# HR Analytics Dashboard - Deepak Eduworld Ltd
+# HR Analytics Dashboard - FN SOLUTIONS WORLD LTD
 
 Interactive HR Dashboard built in MS Excel to analyze 500 employees data.
 
